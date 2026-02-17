@@ -1,7 +1,6 @@
 **!!THIS IS CURRENTLY ENTIRELY UNTESTED!!**
 
-**TODO:** Test PCB design.
-Make a better PCB layout because this one is just a complete mess. But if it works...?
+**TODO:** FIX ATTINY85 FOOTPRINT
 
 ## Kila
 
